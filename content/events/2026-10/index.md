@@ -25,20 +25,6 @@ The webinar series aims to broaden participation in these discussions, facilitat
 
 ## **Upcoming Webinars**
 
-### **When Green Does Not Mean Right: Specifying, Verifying, and Scaling Evaluation of AI-Assisted Research Software**
-
-**30 November 2026 \| 15:00–16:00 UTC**
-
-This talk explores why validation of AI-assisted research software has to stay anchored in the science. The reason is simple. AI tools tend to make the signal go away rather than fix the problem, so explicit scientific invariants matter: they give the AI something it can't silently change. It then turns to specifying behaviour separately from implementation. Executable specifications preserve what matters through regeneration and refactoring \- if and only if the checks come from a person or a different system. The AI should not mark its own homework. Finally, it considers how evaluation must scale with AI intensity. Line-by-line review gives way to invariants, reproducible checks and adversarial review, yet designing those checks still rests on human expertise. Manual practice at different levels of AI autonomy remains a key part of the evaluation infrastructure.
-
-Presented by Michael Sparks, chaired by Oscar Seip, and organised by event manager Kyro Hartzenberg, this session is part of the [Institute for Research Software's AI Series](https://www.software.ac.uk/Events/good-practice-research-software-development-age-ai), taking place from 24 November to 3 December.
-
-**Related workshop theme:** Verifying and validating research software.
-
-[**Register for the webinar**](https://www.eventbrite.co.uk/e/specifying-verifying-scaling-evaluation-of-ai-assisted-research-software-tickets-2003818411811)
-
----
-
 ### **Understanding Future Incentives Around Publishing, Preserving, and Crediting Software**
 
 **Date to be confirmed**
@@ -68,3 +54,13 @@ Organised in collaboration with the [EVERSE project](https://everse.software/) a
 Michael Sparks (University of Manchester) will introduce new practical AI guidance developed by EVERSE in the [Research Software Quality Toolkit (RSQKit)](https://everse.software/RSQKit/ai), highlighting the importance of RSE expertise and evaluation skills. Faruk Diblen (Netherlands eScience Center) will share practical tips for RSE managers, drawing on his work on *rseng-agent-skills*, which packages research software engineering practice for use by AI coding agents. The session will be facilitated by Carlos Martinez-Ortiz (Netherlands eScience Center).
 
 **Related workshop theme:** Developing a playbook for RSE managers and open-source software project leaders.
+
+### **[When Green Does Not Mean Right: Specifying, Verifying, and Scaling Evaluation of AI-Assisted Research Software](https://www.eventbrite.co.uk/e/specifying-verifying-scaling-evaluation-of-ai-assisted-research-software-tickets-2003818411811?aff=oddtdtcreator)**
+
+**30 November 2026 \| 15:00–16:00 UTC**
+
+This talk explores why validation of AI-assisted research software has to stay anchored in the science. The reason is simple. AI tools tend to make the signal go away rather than fix the problem, so explicit scientific invariants matter: they give the AI something it can't silently change. It then turns to specifying behaviour separately from implementation. Executable specifications preserve what matters through regeneration and refactoring \- if and only if the checks come from a person or a different system. The AI should not mark its own homework. Finally, it considers how evaluation must scale with AI intensity. Line-by-line review gives way to invariants, reproducible checks and adversarial review, yet designing those checks still rests on human expertise. Manual practice at different levels of AI autonomy remains a key part of the evaluation infrastructure.
+
+Presented by Michael Sparks, chaired by Oscar Seip, and organised by event manager Kyro Hartzenberg, this session is part of the [Institute for Research Software's AI Series](https://www.software.ac.uk/Events/good-practice-research-software-development-age-ai), taking place from 24 November to 3 December.
+
+**Related workshop theme:** Verifying and validating research software.
