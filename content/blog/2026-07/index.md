@@ -59,7 +59,7 @@ Through Open Science NL, NWO has provided dedicated funding for research softwar
 
 CIT-RUG signed ADORE in October 2023 with the goal of raising awareness of research software's importance. The shift in culture is tangible: researchers and research group leads are increasingly vocal about valuing software as a research output.
 
-With support from an OSNL grant, the DCC has expanded its training offering, adding three extra trainers and launching a certification programme for its [Reproducible Software Development Learning Line](https://www.rug.nl/digital-competence-centre/training-and-events/?lang=en). PhD candidates find particular value in this, as the training credits count towards their doctoral requirements. All [training materials are openly available on GitLab](https://gitrepo.service.rug.nl/dcc/training).
+With support from an OSNL grant, the DCC has expanded its training offering, adding three extra trainers and launching a certification programme for its [Reproducible Software Development Learning Line](https://www.rug.nl/digital-competence-centre/training-and-events/?lang=en). PhD candidates find particular value in this, as the training credits count towards their doctoral requirements. All training materials are openly available on GitLab.
 
 A notable milestone: the DCC's research software steward has been awarded a permanent contract. [Code cafes](https://www.rug.nl/digital-competence-centre/calendar/2026/code-cafe-02-07-2026) run in collaboration with the UMCG DCC have grown in popularity, attracting researchers from social sciences and economics as well as technical disciplines.
 
