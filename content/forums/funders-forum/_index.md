@@ -103,6 +103,7 @@ sections:
         - Nordic eInfrastructure Collaboration (NeIC)
         - Oracle for Research
         - REANNZ
+        - Renaissance Philanthropy 
         - Sage Publishing
         - São Paulo Research Foundation (FAPESP)
         - Schmidt Sciences
