@@ -70,6 +70,9 @@ IgnoreURLs:
   # API, which confirms the DOI is registered without loading the
   # publisher's site (publishers are slow and often block bots).
   - "^https?://(dx\\.)?doi\\.org/"
+  - "https://plos.org"        # 403
+  - "https://www.moore.org/"  # 403
+  - "https://geekfeminism.fandom.com/wiki/Conference_anti-harassment/Policy" # 403
 
 # Note: htmltest has no option to ignore HTTP status codes; add sites that
 # block automated requests to IgnoreURLs above instead.
