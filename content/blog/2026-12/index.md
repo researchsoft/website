@@ -3,10 +3,12 @@ title: "Committing to sustainable research software with ADORE"
 subtitle: ""
 date: '2026-12-10'
 authors:
-  - name: 
-    orcid: 
-  - name: 
-    orcid:
+  - name: Lieke de Boer
+    orcid: https://orcid.org/0000-0003-3381-2040
+  - name: Carlos Martinez-Ortiz
+    orcid: https://orcid.org/0000-0001-5565-7577
+  - name: Marta Teperek
+    orcid: https://orcid.org/0000-0001-8520-5598
 
 categories:
 
