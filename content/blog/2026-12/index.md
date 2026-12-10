@@ -1,7 +1,7 @@
 ---
 title: "Committing to sustainable research software with ADORE"
 subtitle: ""
-date: '2026-12-11'
+date: '2026-12-10'
 authors:
   - name: 
     orcid: 
@@ -14,14 +14,14 @@ summary: "Read more..."
 draft: false
 ---
 
-_This blog was originally published on the [Netherlands eScience Center website](https://blog.esciencecenter.nl/posts/2026-12-09---committing-to-sustainable-research-software-with-adore/)._
+This blog was originally published on the [Netherlands eScience Center website](https://blog.esciencecenter.nl/posts/2026-12-09---committing-to-sustainable-research-software-with-adore/).
 
 *By* [*Lieke de Boer*](https://orcid.org/0000-0003-3381-2040), [*Carlos Martinez-Ortiz*](https://orcid.org/0000-0001-5565-7577)*,* [*Marta Teperek*](https://orcid.org/0000-0001-8520-5598)
 
-*With contributions from: Daniel S. Katz, Ockmer Oosthuizen, Selim Kalayci, Benedikt Wirth*
+*With contributions from Daniel S. Katz, Ockmer Oosthuizen, Selim Kalayci, Benedikt Wirth*
 
 ![My Image](irsc-adore.jpg)
-_Photo from IRSC conference. Credit: <a href="https://www.danmoganphotography.co.uk/">Dan Mogan Photography</a> (CC-BY-NC)_
+_Photo from IRSC26. Credit: <a href="https://www.danmoganphotography.co.uk/">Dan Mogan Photography</a> (CC-BY-NC)_
 
 
 ## **The conference and the session**
