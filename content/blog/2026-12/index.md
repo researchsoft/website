@@ -20,6 +20,9 @@ _This blog was originally published on the [Netherlands eScience Center website]
 
 *With contributions from: Daniel S. Katz, Ockmer Oosthuizen, Selim Kalayci, Benedikt Wirth*
 
+![My Image](irsc-adore.jpg)
+_Photo from IRSC conference. Credit: <a href="https://www.danmoganphotography.co.uk/">Dan Mogan Photography</a> (CC-BY-NC)_
+
 
 ## **The conference and the session**
 
