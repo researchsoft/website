@@ -15,6 +15,7 @@ categories:
 summary: "Read more..."
 draft: false
 ---
+[DOI: 10.59350/cqy1b-j7332](https://doi.org/10.59350/cqy1b-j7332)
 
 This blog was originally published on the [Netherlands eScience Center website](https://blog.esciencecenter.nl/posts/2026-12-09---committing-to-sustainable-research-software-with-adore/).
 
