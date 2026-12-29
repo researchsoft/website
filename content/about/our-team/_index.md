@@ -6,7 +6,7 @@ type: landing
 team_members:
   - name: "Dr Michelle Barker"
     title: "Director"
-    image: "michelle.jpg"
+    image: "michelle.png"
     location: "Australia"
     email: "michelle@researchsoft.org"
     email_label: "Michelle"
